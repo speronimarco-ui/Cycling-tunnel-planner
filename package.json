@@ -1,5 +1,5 @@
 {
-  "name": "tunnel-check",
+  "name": "cycling-tunnel-planner",
   "version": "3.0.0",
   "description": "Finds long or dangerous road tunnels on a bike route",
   "license": "MIT",

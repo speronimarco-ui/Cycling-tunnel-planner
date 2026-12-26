@@ -21,7 +21,7 @@ if (require.main === module) {
     if (e.code !== 'EADDRINUSE' || port >= first + 10) throw e;
     server.listen(++port, host);
   });
-  server.on('listening', () => console.log(`Tunnel Check is running. Open http://localhost:${port}`));
+  server.on('listening', () => console.log(`Cycling tunnel planner is running. Open http://localhost:${port}`));
   server.listen(port, host);
 }
 module.exports = { server };

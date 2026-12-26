@@ -1,8 +1,8 @@
-# Tunnel Check
+# Cycling tunnel planner
 
 Checks a bike route for road tunnels that are long, dark or closed to bikes, before you ride it.
 
-![Tunnel Check showing a numbered list of tunnels next to the route map](docs/screenshot.png)
+![Cycling tunnel planner showing a numbered list of tunnels next to the route map](docs/screenshot.png)
 
 - Rates each tunnel **Avoid**, **Caution** or **Low risk**, and says why
 - Shows its length and how long you will be inside

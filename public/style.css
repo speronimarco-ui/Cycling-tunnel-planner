@@ -10,7 +10,7 @@ body{margin:0;font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color
 #map{grid-area:map;z-index:0;background:var(--soft);min-height:0}
 #profile{grid-area:profile;padding:10px 16px 6px;border-top:1px solid var(--line);min-width:0}
 header{display:flex;justify-content:space-between;align-items:center;min-height:68px;position:sticky;top:0;background:var(--bg);z-index:1}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.125rem;line-height:1.15;color:var(--brand)}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:1.0625rem;line-height:1.15;color:var(--brand)}
 h1{font-size:1.75rem;line-height:1.2;margin:12px 0 8px;text-wrap:balance}h1.route{font-size:1.5rem;overflow-wrap:anywhere}h2{font-size:1.2rem;margin:0}
 p{margin:6px 0}.muted{color:var(--mut);font-size:.875rem}a,.textlink{color:var(--brand)}
 button{font:inherit;font-weight:600;border:0;border-radius:24px;padding:10px 20px;background:var(--brand);color:var(--on);cursor:pointer}
@@ -24,6 +24,7 @@ input{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--mut
 #drop span{display:block}#file:focus-visible+#drop{outline:3px solid var(--brand)}#drop:hover,body.drag #drop{border-color:var(--brand)}
 .lang{position:relative;display:flex;align-items:center;gap:6px;margin-left:auto;padding:7px 12px;border-radius:24px;font-size:.9375rem;font-weight:600;color:var(--brand)}.lang:hover{background:var(--soft)}.lang:focus-within{outline:3px solid var(--brand)}
 #lang{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer;font-size:1rem}#lang option{color:#20281a;background:#fff}
+.brand svg{flex:none}
 #again{display:none;white-space:nowrap}.has-result #again{display:block}.has-result #start{display:none}
 #status:not(:empty){margin:14px 0;padding:12px 14px;border-radius:12px;background:var(--soft)}#status.error{background:var(--danger-bg)}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.stats dt{color:var(--mut);font-size:.8125rem}.stats dd{margin:0;font-weight:700;font-size:1.125rem}
@@ -61,5 +62,5 @@ dialog[open]{display:flex;flex-direction:column;gap:10px}dialog::backdrop{backgr
 .bar{display:flex;justify-content:space-between;align-items:center;gap:12px}.bar h2{overflow-wrap:anywhere}
 #svFrame{flex:1;min-height:0;background:var(--soft);border-radius:8px;overflow:hidden}#svFrame iframe{width:100%;height:100%;border:0;display:block}dialog p{margin:0}
 @media(max-width:760px){#layout{grid-template:"notice" auto "map" 34dvh "profile" auto "panel" minmax(0,1fr)/minmax(0,1fr)}#panel{border:0;border-top:1px solid var(--line);padding:0 16px 20px}#chart{height:84px}
-#profile{padding:6px 10px 2px}header{min-height:56px}#notice{padding:6px 16px;font-size:.8125rem}body:not(.has-result) #layout{grid-template-rows:auto 24dvh auto minmax(0,1fr)}}
+#profile{padding:6px 10px 2px}header{min-height:56px}.brand{font-size:.9375rem;gap:8px}.lang{padding:7px 8px}.has-result .lang svg{display:none}#notice{padding:6px 16px;font-size:.8125rem}body:not(.has-result) #layout{grid-template-rows:auto 24dvh auto minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.pin{transition:none}}
